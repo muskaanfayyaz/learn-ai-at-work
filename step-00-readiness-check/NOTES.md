@@ -1,3 +1,7 @@
+# Step 00: Readiness check — my results
+
+Route: professional (Claude project on local folder + fork, ChatGPT desktop app)
+
 | Check | Passed? | What I read |
 | --- | --- | --- |
 | The two AI apps | No | Checked `customers.csv` in chat: four customers have limits above 10,000. I initially missed two, then corrected the answer after your recheck request. Your app use wasn't verified. |
