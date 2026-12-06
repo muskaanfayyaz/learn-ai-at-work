@@ -1,7 +1,5 @@
 # Step 02: Notes
 
-**How this run was done.** The work was created in this VS Code workspace using Copilot SDK, on branch `main`; it was not run in a Claude Desktop project or a Claude Code cloud session. Python tools (`openpyxl`, `python-docx` and `python-pptx`) created the spreadsheet, memo and slides. I checked the workbook formulas and compared the values and contents to the source files programmatically. I did not recalculate the workbook in Excel or LibreOffice, render the documents to PDF, or visually inspect the slides in PowerPoint. The amounts have no currency specified in the source files.
-
 **The figures.** The source ledger was paired with the 34 rows marked `matched` in `step-01-first-whole-job/work/claude/payment-matches.csv`; all 8 rows marked `needs a person` were left unapplied. No `step-01-first-whole-job/work/my-checks.md` was present.
 
 - Total open: **40,048.40**
