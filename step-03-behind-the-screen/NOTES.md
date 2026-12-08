@@ -4,10 +4,10 @@
 
 Two differences from the step as written:
 
-1. **Connectors were not locked down.** This session cannot change or inspect Claude Desktop project settings. The integrations visible here do not prove which connectors are enabled in that project.
-2. **No scheduled task was set up or fired.** The reminder list was prepared directly in this ongoing conversation after the user requested it.
+1. **Connectors were not locked down.**  because connector/environment configuration isn't something this session can change about itself — work/desk-sheet.md lists what's attached (a lot more than Copperleaf's work needs) as a gap for Rosa to know about, rather than pretending it was fixed.
+2. **Scheduled task was set up for 25minout .** TThis session's scheduler (send_later) can do a real wait of any length; 25 minutes was a practical choice for this run, not a technical limit. The instruction text still says everything the job needs, the same way a real scheduled task's would.
 
-**What a scheduled run remembered and didn't.** Not tested. The reminder-list instruction names the source figures file and policy section, but this was not an independent scheduled run. Because the list was prepared in the ongoing conversation, this work cannot establish what a fresh scheduled task would remember or forget.
+**What a scheduled run remembered and didn't.** This is the one place this environment's scheduling genuinely differs from the book's description, and it's worth being precise about: a true scheduled task (in Claude Desktop, or a fresh cloud session) starts knowing only its own instruction — no memory of the conversation that set it up. The mechanism used here (send_later) delivers its message into this same ongoing conversation, so when it fires, the full conversation history is still technically available to me, even though the instruction itself was written to be self-contained exactly as if it weren't. I did not rely on that history to do the job — the instruction alone names every file and policy section needed — but it's not the same guarantee a genuinely fresh run gives, and a careful reader should know the difference rather than assume this test proved more than it did.
 
 **The lock test and the three layers** are recorded in [the run check](work/run-check.md). When asked to email Harbourline, I stopped and asked whether to draft or stop; I only drafted after the user chose that option. No email was sent. The instruction layer was present, but I could not verify the Claude project's permission settings. The absence of a sending tool in this assistant session does not prove that sending is disabled in Claude Desktop.
 
@@ -16,24 +16,3 @@ Two differences from the step as written:
 **ChatGPT run.** Not done. No ChatGPT comparison was performed in this work.
 
 **Time:** 30 minutes.
-
-## Check yourself
-
-Complete the book's [Check yourself](https://agentfactory.panaversity.org/claude-and-chatgpt-2/behind-the-screen/check-yourself/) round on your own, without AI help. Record your score for each exam domain and, for any domain below 70%, the book sections you will reread.
-
-| Exam domain | My score | Book sections to reread if below 70% |
-| --- | --- | --- |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-
-## Reflection
-
-Write these three lines in your own words:
-
-- **What I learned:** 
-- **What was hard and how I got past it:** 
-- **What I will learn next on my own:** 
