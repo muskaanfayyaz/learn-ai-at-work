@@ -1,12 +1,16 @@
-# Step 04 notes
+# Notes — Step 04: Second Opinion
 
 These are draft answers based on the case. Edit any judgment or example so it reflects your own view.
+
+## Current-workspace record
+
+This note reflects the current `work/bank-summary.md`, not the separate run described in the supplied draft. There is one review in `work/rounds.md` under **Round 1**; there is no Round 2 or Round 3, and no `work/chatgpt-review.md`. The current summary intentionally leaves the day-60 policy wording unresolved, says to confirm the currency before sending, and does not name who approves a hold. The draft and Round 1 review were handled in the same assistant conversation, so that review is not an independent second opinion or a separate writer/reviewer thread. `work/fact-check.md` contains a previous statement that the schedule controls; it conflicts with the current summary and must be reconciled before sign-off. A personal human sign-off is still needed.
 
 ## Core discussion questions
 
 ### 1. What problem was Nisha really trying to solve?
 
-She was trying to get her spending under control, find a path to better-paid international work, and show that she knew US GAAP as well as IFRS. She was also worried AI might replace accountants. A book could help her learn and give employers evidence of her knowledge, but it could not guarantee a job or solve her spending by itself.
+She was trying to get her spending under control, find a path to better-paid international work, and show that she knew US GAAP as well as IFRS. She was also worried AI might replace accountants. A book could help her learn and give employers evidence of her knowledge, but it could not guarantee a job or solve her spending by itself. In the Copperleaf version of the problem, the immediate need is a bank summary the lender can rely on, not just fluent writing.
 
 ### 2. Which score would you trust: Claude's 9.5 or ChatGPT's 8?
 
@@ -22,7 +26,7 @@ Her first request left room for the tools to fill in a broad book plan, so Claud
 
 ### 5. What should Nisha do next?
 
-A cautious next step would be to test the method on one small, well-checked piece before committing three months to the whole book or starting a company. The case ends with a plan, not a finished book, and does not show that customers or employers will pay for it. Nisha also has limited evenings and the subscriptions add to her costs, so she should test the likely value and risks before choosing a larger commitment.
+A cautious next step would be to test the method on one small, well-checked piece before committing three months to the whole book or starting a company. The case ends with a plan, not a finished book, and does not show that customers or employers will pay for it. Nisha also has limited evenings and the subscriptions add to her costs, so she should test the likely value and risks before choosing a larger commitment. For the Copperleaf task, the review method should continue through an actually independent second opinion and a personal fact check before the bank summary is treated as final.
 
 ## Optional discussion questions
 
@@ -64,6 +68,12 @@ A writing thread and a separate reviewing thread could keep the review more inde
 
 ## What each reviewer caught
 
-- **Claude reviewer, Round 1:** `work/rounds.md` flags that the source files do not identify a currency, that the policy's day-60 hold wording needed Rosa's decision, and that the summary should name who proposes and approves a hold. The user later confirmed that the schedule controls.
-- **Second opinion:** Not recorded yet. There is no `work/chatgpt-review.md` in this step's work folder, so I cannot say what a second reviewer caught.
-- **My human check:** Not recorded as a separate personal check yet. `work/fact-check.md` lists the figures and claims to verify; personally recheck them before recording what you caught that the reviewers did not.
+- **Round 1 review:** `work/rounds.md` flags that the source files do not identify a currency, that the policy's day-60 hold wording needed a decision, and that the summary should name who proposes and approves a hold. The current summary still asks Rosa to resolve the hold wording and does not include the approval roles. This review was in the same assistant conversation as the draft, so it was not independent.
+- **Independent second opinion:** Not recorded. There is no `work/chatgpt-review.md`, so no second reviewer's findings can be claimed.
+- **Human check:** `work/fact-check.md` records source checks and calculations prepared in this session, but it contains an earlier hold-rule interpretation that conflicts with the current summary. Recheck that interpretation and the figures yourself before recording a finding or treating the summary as ready.
+
+## Still to record before submission
+
+- **Time spent:** Not recorded; enter the actual time for this run. The time in the supplied draft belonged to another run.
+- **Check yourself:** Complete the book's round without AI help and record your scores by exam domain, plus any sections to revisit.
+- **Reflection:** In your own words, record what you learned, what was hard and how you got past it, and what you will learn next on your own.

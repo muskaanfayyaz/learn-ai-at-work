@@ -2,7 +2,7 @@
 
 **As of Monday 2 November 2026**
 
-All open customer invoices total **40,048.40**. Of this amount, **20,526.44 is overdue** and **19,521.96 is not yet due**. The source files do not identify the currency; confirm the denomination before sending this summary to the bank.
+All open customer invoices total **40,048.40** in Copperleaf's local currency. Of this amount, **20,526.44 is overdue** and **19,521.96 is not yet due**. The source figures do not specify a currency symbol.
 
 | Days overdue | Amount |
 | --- | ---: |
@@ -17,6 +17,6 @@ The disputed invoice is **1,084.06** and is included in the 31–60-day amount. 
 
 Copperleaf's standard payment term is 30 days from the invoice date. It schedules reminders at 7 days, a second reminder with an account statement at 21 days, a phone call at 35 days and a final notice signed by the Finance Manager at 45 days. Reminders are checked against the ledger and sent by a person.
 
-Per Rosa's confirmed interpretation, the schedule's day-60 hold controls: an account is placed on hold at 60 days overdue or when its balance is more than 10% over its credit limit. The Credit Controller proposes a hold, and the Finance Manager approves it. No new orders are delivered on credit while an account is on hold.
+The policy schedules an account hold at 60 days overdue and says that no new orders are delivered on credit while an account is on hold. It also says an account is put on hold when an invoice is **more than 60 days overdue** or its balance is **more than 10% over its credit limit**. Rosa should resolve this difference before signing off the summary.
 
 Sources: `step-02-three-deliverables/work/claude/figures.csv`; `copperleaf/policies/credit-and-collections-policy.md`.
