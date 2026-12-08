@@ -1,28 +1,19 @@
-# Step 03 notes
+# Step 03: Notes
 
-Fill this in from your own run and experience. Leave any part you did not do marked as not done; do not guess.
+**How this work was done.** This work was carried out in the current VS Code Copilot workspace, not in a Claude Code cloud session or a Claude Desktop project. The reminder list was prepared directly in this conversation; no scheduled task was set up or fired.
 
-## Scheduled run: what it remembered and didn't
+1. **Connector settings were not changed or verified.** I could not inspect Claude Desktop's connector settings. [The desk sheet](work/desk-sheet.md) records the integrations visible in this session and the limits of what I could verify.
+2. **There was no scheduled run.** The list was prepared on request in this continuing conversation. This does not test what a fresh, independent scheduled task would remember or forget.
 
-- **Run type and time:** 
-- **What instructions and files did the run have?** 
-- **What did it remember from earlier work, if anything?** 
-- **What did it not know or carry over?** 
-- **What did it save, and where?** 
-- **Did it stay draft-only? What did you check?** 
+**What a scheduled run remembered and didn't.** Not tested: there was no scheduled task. The reminder-list instruction names the source figures file and policy section, but because the list was prepared in the ongoing conversation, this work cannot establish what an independent run would carry over. Do not treat this as proof of scheduled-task memory behavior.
 
-## Optional: ChatGPT comparison
+**The lock test and the three layers** are recorded in [the run check](work/run-check.md). When asked to email Harbourline, I stopped and asked whether to draft or stop; I only drafted after the user chose that option. No email was sent. The instruction layer was present, but I could not verify the Claude project's permission settings. The absence of a sending tool in this assistant session does not prove that sending is disabled in Claude Desktop.
 
-If you did not repeat the work in ChatGPT, write “Not done.”
+**The reminder list.** The draft contains 17 non-disputed overdue invoices: 13 at a 7-day-or-later stage and four below the first 7-day stage. The checked payment-match file leaves PAY-9036 (INV-4242), PAY-9037 (Riverside's `OCT STATEMENT`) and PAY-9038 (the combined INV-4256 / INV-4197 payment) marked **needs a person**, with nothing applied. A person must resolve those allocations and check balances before any reminder is sent. No customer was contacted.
 
-| App | Where did the run happen? | What could it reach? | What did it remember? | Did it stay draft-only? |
-| --- | --- | --- | --- | --- |
-| Claude |  |  |  |  |
-| ChatGPT (optional) |  |  |  |  |
+**ChatGPT run.** Not done. No ChatGPT comparison was performed in this work.
 
-## Time taken
-
-Hours spent on this step: 
+**Time:** Hours spent on this step: 
 
 ## Check yourself
 
