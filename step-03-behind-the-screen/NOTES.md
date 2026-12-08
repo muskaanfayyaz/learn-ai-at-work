@@ -13,7 +13,7 @@
 
 **ChatGPT run.** Not done. No ChatGPT comparison was performed in this work.
 
-**Time:** Hours spent on this step: 
+**Time:** 0.5 hours (30 minutes).
 
 ## Check yourself
 
