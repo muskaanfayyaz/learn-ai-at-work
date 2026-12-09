@@ -1,0 +1,2 @@
+payment_id,invoice_no,amount,confirmed_by,date,note
+PAY-9037,INV-4220,495.46,Ben,2026-11-02,Confirmed by phone
