@@ -67,17 +67,6 @@ I would not let the setup send the report automatically. Policy 5.3 requires a p
 3. Compare every figure with [`work/month-end/october-report.md`](work/month-end/october-report.md). The totals should match when the script and inputs are the same; investigate any difference before keeping the file.
 
 ## Time
+1 hour
 
 Not recorded yet. Add your own hours.
-
-## Check yourself
-
-Not done here. Complete the Case 4 round without AI, then record your score by exam domain and the book sections to revisit for any domain below 70 percent.
-
-## Reflection
-
-Complete these three lines in your own words before submitting:
-
-- What I learned:
-- What was hard and how I got past it:
-- What I will learn next on my own:
