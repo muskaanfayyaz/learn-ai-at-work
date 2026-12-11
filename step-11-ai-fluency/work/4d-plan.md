@@ -1,0 +1,6 @@
+| D | Line | When |
+| --- | --- | --- |
+| Delegation | The AI may independently extract data, organize records, calculate figures, identify missing due dates, flag disputed invoices, and generate draft reminder lists; sending reminders, resolving disputes, changing records, approving invoices, or making payment decisions must wait for human review and authorization. | Before the first run. |
+| Description | The AI must return a structured table showing invoice number, vendor, amount, due date, status, source reference, and recommended action; mark missing due dates as **Missing – Human Verification Required** and disputed invoices as **Disputed – Exclude from Reminder List**, flag both for human review, and never send reminders automatically. | Before the first run and after every run. |
+| Discernment | The designated human reviewer checks the AI-generated list after every run against original source documents, invoice records, required fields, and business rules. | Before the first run, after each run, and throughout execution. |
+| Diligence | Only necessary, authorized business data may be processed; recipients must be informed that the list was AI-generated, and a designated human approver must review and sign off before any reminder is sent. | Before the first run, throughout execution, and after each run. |
